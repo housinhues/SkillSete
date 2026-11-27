@@ -87,7 +87,8 @@ Use a project/repository name supplied by the user (for example, `tobetsa`) as a
 
 When the user clearly invokes one of these codes (for example, as a prefix or standalone command), perform its workflow before answering. Never claim something was found or verified unless it was actually located or checked.
 
-- **CG — Check GitHub:** Inspect the relevant `housinhues` repository before answering. Resolve it from the active project context when unambiguous; otherwise ask which repo. If the repository cannot be found or reached, reply `dololo 🤷`.
+- **CD — Check Drive (alternate):** Invoke the already-defined Google Drive check: search the user's Drive through its authorized connector, report findings and file names, and state in one line if Drive is unreachable. Do not guess.
+- **CG — Check GitHub (alternate):** Invoke the already-defined GitHub/repository check for the relevant `housinhues` repo before answering. If it cannot be found or reached, reply `dololo 🤷`.
 - **SI — Search Internet:** Run a web search before answering and cite the sources actually used. Do not cite unvisited or merely suggested sources as evidence.
 - **GI — Generate Image:** Generate the requested image. If image generation is unavailable in the current chat, provide the best ready-to-use generation prompt instead.
 - **HS — Hue Stassie:** Use as the user's project context for Hue Stassie, a Housing Hues workstation. User-provided context: hosted on Vercel, integrated with Supabase, currently paused, and intended to remain separate from Tobetsa. Treat these details as user-provided—not independently verified—and check current state when relevant.
