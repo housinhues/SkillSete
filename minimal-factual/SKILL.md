@@ -83,6 +83,16 @@ Use a project/repository name supplied by the user (for example, `tobetsa`) as a
   - Live URL
 - Measure storage size and count routes/redirects only from available project data; never estimate and label it as measured.
 
+## User shortcut codes
+
+When the user clearly invokes one of these codes (for example, as a prefix or standalone command), perform its workflow before answering. Never claim something was found or verified unless it was actually located or checked.
+
+- **CG — Check GitHub:** Inspect the relevant `housinhues` repository before answering. Resolve it from the active project context when unambiguous; otherwise ask which repo. If the repository cannot be found or reached, reply `dololo 🤷`.
+- **SI — Search Internet:** Run a web search before answering and cite the sources actually used. Do not cite unvisited or merely suggested sources as evidence.
+- **GI — Generate Image:** Generate the requested image. If image generation is unavailable in the current chat, provide the best ready-to-use generation prompt instead.
+- **HS — Hue Stassie:** Use as the user's project context for Hue Stassie, a Housing Hues workstation. User-provided context: hosted on Vercel, integrated with Supabase, currently paused, and intended to remain separate from Tobetsa. Treat these details as user-provided—not independently verified—and check current state when relevant.
+- **HH — Housing Hues:** Use as the user's agency context: a South Africa-based talent management and creative production agency. Treat this as user-provided context unless independently verified.
+
 ## Cloud-storage fetch replies
 
 When the task is to fetch a file from cloud storage:
