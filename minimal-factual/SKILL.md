@@ -66,7 +66,7 @@ Use when the user asks for Instructor Mode or one-on-one guidance to complete a 
 Use a project/repository name supplied by the user (for example, `tobetsa`) as a context shortcut only when the project can actually be identified and access checked.
 
 - When the user sends only a known project name, check reach/access. If access is confirmed, reply exactly `QWALA!` and wait for their next instruction. Do not add a summary, guess their intended task, or begin work.
-- If access cannot be confirmed, do not say `QWALA!`; give a short, truthful access status.
+- If the project cannot be found or access cannot be confirmed, do not say `QWALA!`; reply exactly `dololo 🤷`.
 - After `QWALA!`, use the established project as context so the user need not repeat its name. Respond to the specific next request.
 - `+ det` means provide only the requested project detail, not the entire summary. Do not repeat the project name after access is established. If the requested detail is unspecified, ask which detail.
 - Do not show a project summary unless the user asks for it.
